@@ -2,7 +2,7 @@
 
 **Google Data Analytics Capstone — Track B (Custom Case Study)**  
 **Tools Used:** Google Cloud BigQuery (SQL), Tableau Public, GitHub  
-**Interactive Dashboard:** *[Link to Tableau Public Dashboard — coming soon]*
+**Interactive Dashboard:** [View Live on Tableau Public](https://public.tableau.com/views/U_S_SNAPEnrollmentAnalysis2012-2019/View-Top10States?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 
@@ -28,7 +28,30 @@ snap-enrollment-analysis/
 ├── data/
 │   ├── national_snap_trends.csv       # Exported national summary (15 snapshots)
 │   └── state_snap_trends.csv          # Exported state summary (754 rows, 51 jurisdictions)
-└── visuals/
-    ├── 01_national_trends.png         # National participation vs. issuance trend
-    ├── 02_state_map.png               # U.S. choropleth map (July 2018 baseline)
-    └── 03_top10_states.png            # Top 10 states by participation
+└── visualization/
+    ├── national_trends.png            # National participation vs. issuance trend
+    ├── state_map.png                  # U.S. choropleth map (July 2018 baseline)
+    └── top_10_states.png              # Top 10 states by participation
+```
+
+---
+
+## Interactive Dashboard
+
+[![Tableau Public](https://img.shields.io/badge/Tableau-View%20Interactive%20Dashboard-E97627?style=for-the-badge&logo=Tableau&logoColor=white)](https://public.tableau.com/views/U_S_SNAPEnrollmentAnalysis2012-2019/View-Top10States?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+Explore the live, interactive dashboard on **Tableau Public** using the top navigation buttons to switch between views:
+- **State Map:** Geographic distribution of SNAP participation across U.S. states (July 2018 baseline), with hover tooltips for total persons and average benefit per person.
+- **National Trends:** Dual-axis timeline comparing U.S. SNAP participation (millions) against monthly benefit issuance ($ billions) from 2012 to 2019.
+- **Top 10 States:** Horizontal bar chart ranking the 10 states with the highest SNAP enrollment in the July 2018 baseline.
+
+### Dashboard Previews
+
+#### U.S. SNAP Participation by State (July 2018 Baseline)
+![State Map](visualization/state_map.png)
+
+#### National Participation vs. Monthly Benefit Issuance (2012–2019)
+![National Trends](visualization/national_trends.png)
+
+#### Top 10 States by SNAP Participation (July 2018 Baseline)
+![Top 10 States](visualization/top_10_states.png)
