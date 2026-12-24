@@ -28,7 +28,7 @@ snap-enrollment-analysis/
 ├── data/
 │   ├── national_snap_trends.csv       # Exported national summary (15 snapshots)
 │   └── state_snap_trends.csv          # Exported state summary (754 rows, 51 jurisdictions)
-└── visualization/
+└── Visualization/
     ├── national_trends.png            # National participation vs. issuance trend
     ├── state_map.png                  # U.S. choropleth map (July 2018 baseline)
     └── top_10_states.png              # Top 10 states by participation
@@ -48,10 +48,10 @@ Explore the live, interactive dashboard on **Tableau Public** using the top navi
 ### Dashboard Previews
 
 #### U.S. SNAP Participation by State (July 2018 Baseline)
-![State Map](visualization/state_map.png)
+![State Map](Visualization/state_map.png)
 
 #### National Participation vs. Monthly Benefit Issuance (2012–2019)
-![National Trends](visualization/national_trends.png)
+![National Trends](Visualization/national_trends.png)
 
 #### Top 10 States by SNAP Participation (July 2018 Baseline)
-![Top 10 States](visualization/top_10_states.png)
+![Top 10 States](Visualization/top_10_states.png)
